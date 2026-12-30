@@ -2,7 +2,7 @@
 
 Juego de estilo Game Boy Advance para aprender lógica formal con **árboles (tableaux)**. Es la hermana de Logic Advance: mismos diez mundos, de la lógica clásica a los teoremas de Gödel, y la misma guía, Minerva la lechuza, pero en vez de deducción natural estilo Fitch se razona construyendo árboles. Solo en español.
 
-**Jugar:** https://ontoterrorist.github.io/logic-tableaux/
+**Jugar:** https://onto-studio.github.io/logic-tableaux/
 
 | Mundo | Lógica |
 |---|---|
